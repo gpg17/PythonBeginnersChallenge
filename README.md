@@ -63,7 +63,7 @@ This repository contains all completed Python fundamentals exercises (Part 1) an
 ![Add Student](add.png)
 
 ### 2. Viewing All Students
-![View All Students](review.png)
+![View All Students](view.png)
 
 ### 3. Searching a Student by Roll Number
 ![Search Student](search.png)
